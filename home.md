@@ -26,7 +26,7 @@ source bin/activate
 Obtain the url to your git repository.
 
 ```bash
-git clone git@workflow.ijs.si:mothra.git
+git clone git@source.ijs.si:mothra.git
 ```
 
 ### Install requirements ###
@@ -49,6 +49,11 @@ python manage.py syncdb
 ### Migrate database ###
 ```bash
 python manage.py migrate
+```
+
+### Import packages ###
+```bash
+python manage.py auto_import_packages
 ```
 
 ## Running ##
