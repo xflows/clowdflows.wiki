@@ -51,7 +51,7 @@ which reflect the categories listed above.
 
 Of course the code can be divided into other Python modules. For example, the `wsm.py` module includes the class implementing the *Weighted sum model*, which is used in the views.
 
-Interaction and visualization widgets also have corresponding templates. These (usually) also contain JavaScript for handling their GUIs.
+Interaction and visualization widgets have corresponding templates. These (usually) also contain JavaScript for handling their GUIs.
 
 ## Widgets ##
 The package includes the following widgets:
