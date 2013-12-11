@@ -1,4 +1,7 @@
 # ClowdFlows developer wiki #
-## Table of contents ##
+
+## Basics ##
 
 [Setting up your own development version](getting-started)
+[Creating a package](packages)
+[Creating a widget](widget)
