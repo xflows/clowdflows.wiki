@@ -3,7 +3,8 @@
 ## Dumping to Weka and Orange tables
 
 The mysql package requires the mysql-connector-python package. If you installed everything in requirements.txt, you should already have it. Otherwise: 
-```pip install mysql-connector-python
+```bash
+pip install mysql-connector-python
 ```
 For dumping stuff to weka/orange data structures this is everything you need. 
 
@@ -18,11 +19,13 @@ Find the yap binaries for your OS or compile from source from [Yap downloads](ht
 ### Yap with mysql support
 
 You'll need the mysql dev package. On debian systems: 
-```sudo apt-get install libmysqlclient-dev
+```bash
+sudo apt-get install libmysqlclient-dev
 ```
 
 Compiling yap: 
-```git clone git://yap.dcc.fc.up.pt/yap-6
+```bash
+git clone git://yap.dcc.fc.up.pt/yap-6
 cd yap-6
 mkdir build
 cd build
@@ -31,14 +34,17 @@ make
 ```
 
 If everything went ok, run yap to see if myddas was successfully compiled with yap. Run: 
-```./yap
+```bash
+./yap
 ```
 you should see something like: 
-```YAP 6.2.3 (x86_64-linux): Mon Apr  8 11:19:20 CEST 2013
+```bash
+YAP 6.2.3 (x86_64-linux): Mon Apr  8 11:19:20 CEST 2013
 MYDDAS version MYDDAS-0.9.1
    ?- 
 ```
 
 Install: 
-```make install
+```bash
+make install
 ```
