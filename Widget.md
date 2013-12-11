@@ -87,6 +87,8 @@ def delay(input_dict,widget):
     return output_dict
 ```
 
-This is the delay widget that takes the number of seconds as an input and sleeps for that amount of seconds. Each time after a sleep the progress bar is updated. **IMPORTANT** the default runserver and runserver_plus will not show progress bars as they cannot handle threads. To see progress bars in your local installation of ClowdFlows, please use Django Devserver
+This is the delay widget that takes the number of seconds as an input and sleeps for that amount of seconds. Each time after a sleep the progress bar is updated. **IMPORTANT** the default runserver and runserver_plus will not show progress bars as they cannot handle threads. To see progress bars in your local installation of ClowdFlows, please use Django Devserver.
 
 https://github.com/dcramer/django-devserver
+
+The widget must be saved each time the progress bar is updated. The widget.progress atribute must be an integer between 1 and 100. Only use 100 when the widget has finished executing, because the user interface will stop polling for the progress when it is at 100.
