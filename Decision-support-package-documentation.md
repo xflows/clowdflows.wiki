@@ -1,5 +1,5 @@
 # ClowdFlows decision support package documentation #
-This document provides a short overview of the decision support package. The first section is describes the organization, while the second section describes the individual widgets and how they can be used.
+This document provides a short overview of the decision support package. The first section describes the organization, while the second section describes the individual widgets and how they can be used.
 
 ## Organization ##
 The package follows the recommended code structure of ClowdFlows packages:
