@@ -64,7 +64,7 @@ Important things you should know:
 When you have added or modified an abstract widget you can export it to a package data file.
 
 ```bash
-python manage.py export_package -u $your_package_name$ workflows/$your_package_name$/db/package_data.json
+python manage.py export_package -u workflows/$your_package_name$/db/package_data.json $your_package_name$
 ```
 
 The -u switch will assign new UIDs to objects that do not have them set. New widgets normally do not have UIDs set yet.
