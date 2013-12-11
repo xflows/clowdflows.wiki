@@ -45,12 +45,13 @@ The **variable** attribute of both the input and the output are important becaus
 
 Let's say you have chosen **mypackage_action** as the action (function name), an input with the variable **inp1** and an output with the variable **out1**. Open the **library.py** file in your package folder and add the following: 
 
-´´´
+```
 def my_package_action(input_dict):
     output_dict = {}
     output_dict['out1'] = input_dict['inp1']
     return output_dict
-´´´
+```
+
 The action function takes a dictionary as an input and returns a dictionary as an output. The keys of the dictionaries correspond to the variables of inputs and outputs. **IMPORTANT**: if a widget has an output with a variable that is not found in the dictionary when the widget executes, an exception will be raised. So make sure you return a dictionary with **all** the outputs.
 
 This sample action function merely takes what is on the input and puts it on the output.
@@ -66,7 +67,7 @@ After that you need to do two thing:
 
 Here is an example of an action of a widget that implements a progress bar: 
 
-´´´
+```
 def delay(input_dict,widget):
     widget.progress=0
     widget.save()
@@ -84,7 +85,7 @@ def delay(input_dict,widget):
     output_dict = {}
     output_dict['data'] = input_dict['data']
     return output_dict
-´´´
+```
 
 This is the delay widget that takes the number of seconds as an input and sleeps for that amount of seconds. Each time after a sleep the progress bar is updated. **IMPORTANT** the default runserver and runserver_plus will not show progress bars as they cannot handle threads. To see progress bars in your local installation of ClowdFlows, please use Django Devserver
 
