@@ -1,4 +1,4 @@
-# Mothra Django Project #
+# Local installation of the Mothra project #
 ## Prerequisites ##
 
 - python >= 2.5
