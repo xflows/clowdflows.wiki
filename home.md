@@ -1,3 +1,5 @@
+[Test](test)
+
 # Local installation of the Mothra project #
 ## Prerequisites ##
 
