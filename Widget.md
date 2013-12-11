@@ -23,7 +23,7 @@ Here you enter the attributes of the widget.
 * **Category** determines to which category this widget belongs. Categories can be nested.
 * **Visualization view** is (like the action) a python function that is a view that will render a template.
 * If the **User** field is blank, everyone will see the widget, otherwise just this user. This is mainly used for Web Service imports as they are only visible to users that imported them.
-** The widget can be **interactive**. This means that when a user executes the widget, the action will perform, then the **interaction view** will be executed and finally the **Post interact action** will be executed.
+* The widget can be **interactive**. This means that when a user executes the widget, the action will perform, then the **interaction view** will be executed and finally the **Post interact action** will be executed.
 * **Image** and **Treeview image** are deprecated and will be phased out soon. Please use the **static image** field. This simplifies sending images to other installations of ClowdFlows. In the static image field just enter the filename of the image (without the path). The path will be $package_name$/icons/widget/$filename$ and $package_name$/icons/treeview/$filename$ where the treeview image is the small image that appears in the treeview on the left side and the widget image is the actual normal sized icon for the widget. **IMPORTANT**: the static image field only works if the **package** is set.
 * The flag **has progress bar** determines if the widget implements a progress bar. Implementations of progress bars are displayed later on this wiki page.
 * The **is streaming** flag is currently under construction, please do not use it yet.
