@@ -39,7 +39,7 @@ The `static` folder contains static files used by the package. Currently these i
 
 The `templates` folder contains Django template HTML files. These are divided into `interactions` and `visualizations`.
 
-Most widgets in ClowdFlows can be divided into three categories: *regular*, *interactive*, *visualization* and *special* widgets. Regular widgets simply take an input and produce an output, while interactive widgets take an input, request some additional input from the user (e.g., setting weights of attributes) and produce an output. Visualization widgets take an input and output a certain visualization based on the input (e.g., displaying a chart or a dataset).
+Most widgets in ClowdFlows can be divided into three categories: *regular*, *interactive* and *visualization* widgets. Regular widgets simply take an input and produce an output, while interactive widgets take an input, request some additional input from the user (e.g., setting weights of attributes) and produce an output. Visualization widgets take an input and output a certain visualization based on the input (e.g., displaying a chart or a dataset).
 
 The widget views, i.e., functions which are called when a widget is executed by the user, are divided into: 
 
