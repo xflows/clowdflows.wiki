@@ -53,7 +53,7 @@ python manage.py migrate
 
 ### Import packages ###
 ```bash
-python manage.py auto_import_packages
+python manage.py auto_import_packages -n
 ```
 
 ## Running ##
