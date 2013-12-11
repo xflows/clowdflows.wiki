@@ -28,7 +28,7 @@ Here you enter the attributes of the widget.
 * The flag **has progress bar** determines if the widget implements a progress bar. Implementations of progress bars are displayed later on this wiki page.
 * The **is streaming** flag is currently under construction, please do not use it yet.
 * The **Order** determines the order in which the widget will be displayed in the repository. This is set automatically when sorting widgets in a single category from the admin.
-* **UID** is set automatically when you export a package
+* **UID** is set automatically when you export a package with the -u switch.
 * **Package** is the package name. You are encouraged to use packages.
 
 After you have filled in the attributes, enter the inputs and outputs. Inputs have several more or less self explanatory attributes. You are encouraged to set a **parameter type** for each input even if is not a parameter, as users have the option to turn each input into a parameter and vice-versa. If you choose the parameter type **select box** you have to add Abstract Options to fill in the options. This can be done by navigating to: 
