@@ -3,7 +3,7 @@
 ## Basics ##
 
 [Setting up your own development version](getting-started)
-[Creating a package](packages)
+[Creating a package](creating-a-package)
 [Creating a widget](widget)
 
 ## Advanced ##
