@@ -2,7 +2,7 @@
 
 ## Basics ##
 
-[Setting up your own development version](setting-up-your-development-version)
+[Setting up your own development version](Setting-Up-Your-Development-Version-Of-Clowd-Flows)
 [Creating a package](creating-a-package)
 [Creating a widget](widget)
 
