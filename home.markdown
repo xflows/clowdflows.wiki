@@ -8,9 +8,9 @@
 
 ## Advanced ##
 
-[The Workflow model](model)
+[The Workflow model](The-Workflow-Model)
 
 ## Widget packages docs ##
 
-[Installing requirements for the MySQL and ILP packages](ilp)
-[Decision support package](decision_support)
+[Installing requirements for the MySQL and ILP packages](Installing-Requirements-For-The-Ilp-Package)
+[Decision support package](Decision-Support-Package-Documentation)
