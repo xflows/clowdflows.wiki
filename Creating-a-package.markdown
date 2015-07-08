@@ -18,7 +18,7 @@ This command creates a new package based on **package_template**. It generates n
 The template package has a few default widgets. If you wish to see them you will have to import the package first (this will import all objects into your database). Use the import_package command. Please note that the import package command takes a json filename as an input and not the package name.
 
 ```bash
-python manage.py import_package workflows/$new_package_name$/db/package_data.json
+python manage.py import_package $new_package_name$
 ```
 
 ## New package overview ##
@@ -72,7 +72,5 @@ INSTALLED_APPS_WORKFLOWS_SUB = (
 When you have added or modified an abstract widget you can export it to a package data file.
 
 ```bash
-python manage.py export_package -u workflows/$your_package_name$/db/package_data.json $your_package_name$
+python manage.py export_package $your_package_name$
 ```
-
-The -u switch will assign new UIDs to objects that do not have them set. New widgets normally do not have UIDs set yet.
