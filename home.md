@@ -12,7 +12,7 @@
 
 ## Advanced ##
 
-[The Workflow model](The-Workflow-Model)
+[Removing widgets from exported packages](removing-widgets)
 
 ## Widget packages docs ##
 
