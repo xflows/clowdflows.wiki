@@ -8,6 +8,8 @@
 
 [Creating a widget](widget)
 
+[Creating a widget - Example](example)
+
 ## Advanced ##
 
 [The Workflow model](The-Workflow-Model)
