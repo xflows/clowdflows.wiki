@@ -1,0 +1,24 @@
+It is possible to create external ClowdFlows packages which can be installed with pip and included into ClowdFlows.
+
+This allows us to have separate repositories for different packages. As time will progress I will move most of the packages to external packages so that we will keep only the bare minimum in the main ClowdFlows repository.
+
+Here is an example of an external package:
+
+https://github.com/anzev/rdm
+
+The Python package is called rdm and features two ClowdFlows packages:
+
+    rdm.db
+    rdm.wrappers
+
+Each of these packages is pretty much the same as all the internal ClowdFlows packages in the workflows folder.
+
+In order to import these packages you must do the following:
+
+* add 'rdm.db' and 'rdm.wrappers' to your INSTALLED_APPS_EXTERNAL_PACKAGES setting (an example is shown in __local_settings.py)
+    * Do one of the following:
+        * import each package separately
+            * python manage.py import_package rdm.db
+            * python manage.py import_package rdm.wrappers
+        * import all packages (which will also import external packages)
+            * python manage.py import_all
