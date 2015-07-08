@@ -35,7 +35,7 @@ git clone git@source.ijs.si:kt/mothra.git
 
 ### Install requirements ###
 ```bash
-cd mothra
+cd clowdflows
 pip install -r requirements.txt
 ```
 
