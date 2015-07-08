@@ -30,7 +30,7 @@ source bin/activate
 Obtain the url to your git repository.
 
 ```bash
-git clone git@source.ijs.si:kt/mothra.git
+git clone git@github.com:janezkranjc/clowdflows.git
 ```
 
 ### Install requirements ###
