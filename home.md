@@ -14,6 +14,8 @@
 
 [Removing widgets from exported packages](removing-widgets)
 
+[Creating external packages](external-packages)
+
 ## Widget packages docs ##
 
 [Installing requirements for the MySQL and ILP packages](Installing-Requirements-For-The-Ilp-Package)
