@@ -1,3 +1,5 @@
+# Creating an external package
+
 It is possible to create external ClowdFlows packages which can be installed with pip and included into ClowdFlows.
 
 This allows us to have separate repositories for different packages. As time will progress I will move most of the packages to external packages so that we will keep only the bare minimum in the main ClowdFlows repository.
@@ -22,6 +24,8 @@ In order to import these packages you must do the following:
             * python manage.py import_package rdm.wrappers
         * import all packages (which will also import external packages)
             * python manage.py import_all
+
+## Exporting the package after making changes to the database
 
 If I have an external package entitled 'extpackage' in the following directory:
 
